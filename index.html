@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Energía Pro - Soluciones eléctricas profesionales para el hogar, empresas e industria. Instalaciones, mantenimiento y eficiencia energética.">
+    <meta name="keywords" content="electricista, energía solar, instalación eléctrica, domótica, argentina">
+    <meta name="author" content="Energía Pro">
+    <meta property="og:title" content="Energía Pro | Soluciones Eléctricas Profesionales">
+    <meta property="og:description" content="Soluciones eléctricas para el hogar y la industria">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text=Energia+Pro">
+    <title>Energía Pro | Soluciones Eléctricas Profesionales en Argentina</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+
+        /* Header y Navegación */
+        header {
+            background: linear-gradient(135deg, #003366 0%, #004d99 100%);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Contenedor principal */
+        .container {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* Grid responsive */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        /* Tarjetas de servicios */
+        .card {
+            border: 1px solid #ddd;
+            padding: 0;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+            background: white;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 24px rgba(0, 51, 102, 0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card h3 {
+            color: #003366;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .card-features {
+            text-align: left;
+            margin: 15px 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .card-features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .card-features li {
+            padding: 5px 0;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .card-features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #25d366;
+            font-weight: bold;
+        }
+
+        /* Secciones */
+        section {
+            margin: 60px 0;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2rem;
+            color: #003366;
+            margin-bottom: 30px;
+        }
+
+        /* Botones */
+        .btn-wpp {
+            display: inline-block;
+            background: linear-gradient(135deg, #25d366 0%, #20ba58 100%);
+            color: white;
+            padding: 16px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1rem;
+            margin: 20px auto;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-wpp:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #003366 0%, #004d99 100%);
+            box-shadow: 0 4px 12px rgba(0, 51, 102, 0.3);
+        }
+
+        .btn-secondary:hover {
+            box-shadow: 0 6px 16px rgba(0, 51, 102, 0.4);
+        }
+
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            background: linear-gradient(135deg, #f0f8ff 0%, #e6f2ff 100%);
+            padding: 50px 20px;
+            border-radius: 12px;
+            margin: 40px 0;
+        }
+
+        .cta-section h2 {
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        /* Mapa */
+        .map-container {
+            margin: 60px 0;
+            text-align: center;
+        }
+
+        .map-container iframe {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Testimonios */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            border-left: 4px solid #25d366;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #003366;
+        }
+
+        .stars {
+            color: #ffc107;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        .footer-links {
+            margin: 15px 0;
+        }
+
+        .footer-links a {
+            color: #25d366;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #20ba58;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+
+            .grid {
+                gap: 20px;
+            }
+
+            .btn-wpp {
+                padding: 14px 30px;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* Animaciones */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .card {
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        /* Badge de promoción */
+        .badge {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>⚡ Energía Pro</h1>
+    <p>Soluciones eléctricas profesionales para el hogar, empresas e industria</p>
+</header>
+
+<div class="container">
+    <!-- Sección de Servicios -->
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://via.placeholder.com/300x220?text=Instalacion+Hogar&bg=e3f2fd&text_color=1976d2" alt="Servicios Residenciales - Iluminación LED y Domótica">
+                <div class="card-content">
+                    <span class="badge">Popular</span>
+                    <h3>Residencial</h3>
+                    <p>Instalaciones eléctricas modernas para tu hogar</p>
+                    <div class="card-features">
+                        <ul>
+                            <li>Iluminación LED inteligente</li>
+                            <li>Sistemas de domótica</li>
+                            <li>Tableros modernos</li>
+                            <li>Reparaciones urgentes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/300x220?text=Servicios+Empresas&bg=f3e5f5&text_color=7b1fa2" alt="Servicios para Empresas - Mantenimiento Eléctrico">
+                <div class="card-content">
+                    <h3>Empresas</h3>
+                    <p>Eficiencia energética y mantenimiento profesional</p>
+                    <div class="card-features">
+                        <ul>
+                            <li>Auditorías energéticas</li>
+                            <li>Mantenimiento preventivo</li>
+                            <li>Sistemas de respaldo</li>
+                            <li>Consultoría técnica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/300x220?text=Industrial&bg=fff3e0&text_color=e65100" alt="Soluciones Industriales - Alta Tensión">
+                <div class="card-content">
+                    <h3>Industrial</h3>
+                    <p>Soluciones de alta tensión y automatización</p>
+                    <div class="card-features">
+                        <ul>
+                            <li>Subestaciones eléctricas</li>
+                            <li>Automatización industrial</li>
+                            <li>Control de maquinaria</li>
+                            <li>Proyectos llave en mano</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CTA -->
+    <section class="cta-section">
+        <h2>¿Necesitas un presupuesto?</h2>
+        <p>Contacta con nosotros ahora y recibe una consulta gratuita</p>
+        <a href="https://wa.me/5491112345678?text=Hola,%20me%20interesa%20un%20presupuesto%20para%20servicios%20eléctricos" class="btn-wpp" target="_blank" rel="noopener noreferrer">
+            💬 Contactar por WhatsApp
+        </a>
+    </section>
+
+    <!-- Sección de Testimonios -->
+    <section id="testimonios">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <div class="testimonials">
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Excelente servicio. Los técnicos fueron puntuales y profesionales. Recomendado!"</p>
+                <div class="testimonial-author">- Juan García</div>
+            </div>
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Instalaron la domótica en mi casa. Muy satisfecho con el trabajo realizado."</p>
+                <div class="testimonial-author">- María López</div>
+            </div>
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>"Empresa confiable. Entrega a tiempo y garantía en todos los trabajos."</p>
+                <div class="testimonial-author">- Carlos Rodríguez</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Ubicación -->
+    <section class="map-container">
+        <h2>¿Dónde nos encontramos?</h2>
+        <p style="color: #666; margin-bottom: 20px;">Nos ubicamos en Buenos Aires y atendemos toda la región metropolitana</p>
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.0145640819397!2d-58.38158592345284!3d-34.60368197264446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a335f73e9b9b5b%3A0xf1c6b4f4c4d4e4f4!2sBuenos%20Aires%2C%20Argentina!5e0!3m2!1ses!2sar!4v1234567890" 
+            width="100%" 
+            height="400" 
+            style="border:0; border-radius: 10px;" 
+            allowfullscreen="" 
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+
+</div>
+
+<footer>
+    <div class="footer-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="https://wa.me/5491112345678" target="_blank" rel="noopener noreferrer">Contacto</a>
+    </div>
+    <p>&copy; 2026 Energía Pro - Tu socio eléctrico de confianza</p>
+    <p style="font-size: 0.9rem; opacity: 0.8;">Licencia profesional | Garantía en todos los trabajos</p>
+</footer>
+
+</body>
+</html>
